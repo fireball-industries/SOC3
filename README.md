@@ -23,7 +23,7 @@ SOC3-Certification-Repo/
 ├── Logos_Badges/                    # Compliance seals for marketing
 │   └── SOC3_Certified_Seal.png
 ├── Contact_Us.md                    # Contact form or instructions
-├── License                          # MIT License
+├── License                          # EmberNet Source License Agreement 1.0
 ├── README.md                        # This overview
 ├── Security_Overview.md             # Fireball's high-level security controls
 ├── SOC3_Report.pdf                  # Official CPA-issued SOC 3 report
